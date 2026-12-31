@@ -2,6 +2,9 @@
 
 A presentation-ready browser prototype for the ZenAlert environmental early-warning platform, with a FastAPI service, responsive dashboard, and focused sensor-node simulation.
 
+**Where to start**
+
+Walk through a sample warning and check its timestamp and displayed location. This dashboard is a simulation for demonstration and must not be used for emergency decisions.
 
 ## Hardware & PCB Design
 
@@ -141,3 +144,7 @@ The dashboard uses the FastAPI service when it is running and retains simulated 
 - YOLOv8 / CNN-LSTM inference outputs
 - Local image evidence from the gateway
 - Alert gateways (SMS/push/siren/CAP feed)
+
+## Code reuse
+
+The [MIT license](LICENSE) applies to original source code contributed by Priyanshu Bisht and participating collaborators who authorized this license. This grant excludes third-party code, artwork, media, fonts, model weights, datasets, personal documents and branding. Existing notices and attribution requirements remain in effect.
